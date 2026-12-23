@@ -79,7 +79,7 @@ Before running it, change the path in the `pd.read_csv(...)` cell to `"Churn Mod
 ## Project structure
 
 ```
-├── .streamlit/config.toml     # Dashboard colour theme
+├── config.toml                # Dashboard colour theme
 ├── fonts/                     # Bundled fonts and their licences
 ├── ANN_Assignment.ipynb       # Exploration, training, tuning and comparison
 ├── Bank_Customer_Churn.py     # Streamlit dashboard
@@ -89,7 +89,7 @@ Before running it, change the path in the `pd.read_csv(...)` cell to `"Churn Mod
 ```
 
 ## Results
-###[My Live Model](https://bank-customer-churn-sugamsagar-458.streamlit.app/)
+[My Live Model](https://bank-customer-churn-sugamsagar-458.streamlit.app/)
 
 ### Dashboard models
 
