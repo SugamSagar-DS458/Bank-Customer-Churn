@@ -89,7 +89,7 @@ Before running it, change the path in the `pd.read_csv(...)` cell to `"Churn Mod
 ```
 
 ## Results
-###{My Live Model}[https://bank-customer-churn-sugamsagar-458.streamlit.app/]
+###[My Live Model](https://bank-customer-churn-sugamsagar-458.streamlit.app/)
 
 ### Dashboard models
 
