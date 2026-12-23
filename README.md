@@ -53,7 +53,7 @@ The tuned network uses the best settings from the notebook's KerasTuner search: 
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
+git clone https://github.com/<SugamSagar-DS458>/<Bank-Customer-Churn>.git
 cd <your-repo>
 
 python -m venv .venv
