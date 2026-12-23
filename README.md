@@ -41,7 +41,7 @@ A **call cut-off** slider in the sidebar sets the probability at which a custome
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
+git clone https://github.com/<SugamSagar-DS458>/<Bank-Customer-Churn>.git
 cd <your-repo>
 
 python -m venv .venv
