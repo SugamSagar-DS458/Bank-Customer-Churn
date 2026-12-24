@@ -54,7 +54,7 @@ The tuned network uses the best settings from the notebook's KerasTuner search: 
 
 ```bash
 git clone https://github.com/<SugamSagar-DS458>/<Bank-Customer-Churn>.git
-cd <your-repo>
+cd <Bank-Customer-Churn>
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
